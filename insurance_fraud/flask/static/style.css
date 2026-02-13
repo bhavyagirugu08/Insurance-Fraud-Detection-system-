@@ -1,0 +1,191 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #333;
+}
+
+/* =========================
+   HEADER / NAVBAR
+========================= */
+header {
+    background: #2f2f2f;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+.btn {
+    border: 1px solid gold;
+    padding: 6px 14px;
+    border-radius: 4px;
+}
+
+/* =========================
+   HOME – HERO SECTION
+========================= */
+.hero {
+    height: 400px;
+    background: url("../images/fraud.jpg") center/cover no-repeat;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.6);
+    height: 100%;
+    color: white;
+    padding: 120px 80px;
+}
+
+.overlay h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.overlay p {
+    font-size: 16px;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+/* =========================
+   ABOUT PAGE
+========================= */
+.about-container {
+    display: flex;
+    gap: 40px;
+    padding: 60px 80px;
+    background: #f9f9f9;
+}
+
+.about-image img {
+    width: 420px;
+    border-radius: 8px;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-box {
+    background: white;
+    padding: 18px 22px;
+    margin-bottom: 18px;
+    border-left: 5px solid gold;
+    box-shadow: 0 0 5px rgba(0,0,0,0.05);
+}
+
+.about-box h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.about-box p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =========================
+   COMMON CENTER TITLE
+========================= */
+.center {
+    text-align: center;
+    margin: 30px 0;
+    font-size: 24px;
+}
+
+/* =========================
+   PREDICT PAGE – FORM
+========================= */
+.grid-form {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    padding: 30px 60px;
+}
+
+.grid-form input {
+    padding: 8px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+}
+
+button {
+    grid-column: span 4;
+    padding: 10px;
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: darkgreen;
+}
+
+/* =========================
+   RESULT PAGE
+========================= */
+.result {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.result h2 {
+    font-size: 26px;
+}
+
+.status {
+    color: purple;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+
+    .overlay {
+        padding: 80px 40px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        padding: 40px 30px;
+    }
+
+    .about-image img {
+        width: 100%;
+    }
+
+    .grid-form {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px;
+    }
+
+    button {
+        grid-column: span 2;
+    }
+}

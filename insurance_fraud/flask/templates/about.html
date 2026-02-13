@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About - Insurance Fraud</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <h2>AUTO INSURANCE CLAIMS.</h2>
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/predict">Predict</a>
+    </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<div class="about-container">
+
+    <div class="about-image">
+        <img src="template/fraud.jpg" alt="Insurance Fraud">
+    </div>
+
+    <div class="about-content">
+
+        <div class="about-box">
+            <h3>📊 Data Collection and Preprocessing</h3>
+            <p>
+                The first step involves collecting insurance data and preprocessing it
+                to handle missing values, categorical data, outliers and inconsistencies.
+            </p>
+        </div>
+
+        <div class="about-box">
+            <h3>⚙ Feature Engineering and Model Selection</h3>
+            <p>
+                Selecting relevant features and transforming them into suitable formats.
+                Machine learning algorithms such as KNN, Naive Bayes, Decision Trees,
+                Random Forest are used.
+            </p>
+        </div>
+
+        <div class="about-box">
+            <h3>📈 Model Training and Evaluation</h3>
+            <p>
+                The model is trained using processed data and evaluated using accuracy,
+                precision, recall and F1-score metrics.
+            </p>
+        </div>
+
+        <div class="about-box">
+            <h3>🚀 Model Deployment</h3>
+            <p>
+                The final model is deployed using Flask for real-time fraud prediction
+                so that no frauds occur in insurance claims.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>

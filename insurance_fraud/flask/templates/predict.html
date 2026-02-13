@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insurance Fraud Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header>
+    <h2>AUTO INSURANCE CLAIMS.</h2>
+    <nav>
+        <a href="/">Home</a>
+        <a href="about.html">About</a>
+        <a href="#">Contact</a>
+        <a class="btn" href="/predict">Predict</a>
+    </nav>
+</header>
+
+<h1 class="center">Insurance Fraud Detection</h1>
+
+<form action="/result" method="post" class="grid-form">
+
+<input name="months_as_customer" placeholder="months_as_customer">
+<input name="policy_number" placeholder="policy_number">
+<input name="policy_bind_date" placeholder="policy_bind_date">
+<input name="policy_state" placeholder="policy_state">
+
+<input name="policy_csl" placeholder="policy_csl">
+<input name="policy_deductable" placeholder="policy_deductable">
+<input name="policy_annual_premium" placeholder="policy_annual_premium">
+<input name="insured_zip" placeholder="insured_zip">
+
+<input name="insured_sex" placeholder="insured_sex">
+<input name="insured_occupation" placeholder="insured_occupation">
+<input name="insured_hobbies" placeholder="insured_hobbies">
+<input name="insured_relationship" placeholder="insured_relationship">
+
+<input name="capital_gains" placeholder="capital_gains">
+<input name="capital_loss" placeholder="capital_loss">
+<input name="incident_date" placeholder="incident_date">
+<input name="incident_type" placeholder="incident_type">
+
+<input name="collision_type" placeholder="collision_type">
+<input name="incident_severity" placeholder="incident_severity">
+<input name="authorities_contacted" placeholder="authorities_contacted">
+<input name="incident_location" placeholder="incident_location">
+
+<input name="incident_hour_of_the_day" placeholder="incident_hour_of_the_day">
+<input name="number_of_vehicles_involved" placeholder="number_of_vehicles_involved">
+<input name="property_damage" placeholder="property_damage">
+<input name="bodily_injuries" placeholder="bodily_injuries">
+
+<input name="witnesses" placeholder="witnesses">
+<input name="police_report_available" placeholder="police_report_available">
+<input name="total_claim_amount" placeholder="total_claim_amount">
+<input name="auto_make" placeholder="auto_make">
+
+<input name="auto_model" placeholder="auto_model">
+<input name="auto_year" placeholder="auto_year">
+
+<button type="submit">submit</button>
+
+</form>
+
+</body>
+</html>
